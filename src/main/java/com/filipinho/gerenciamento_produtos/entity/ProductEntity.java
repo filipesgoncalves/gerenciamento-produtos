@@ -14,7 +14,7 @@ public class ProductEntity {
     private String name;
     @Column(name = "preco")
     private BigDecimal price;
-    private Integer anoPublicacao;
+    private Integer estoque;
 
     public ProductEntity() {
 
@@ -44,11 +44,11 @@ public class ProductEntity {
         this.price = price;
     }
 
-    public Integer getAnoPublicacao() {
-        return anoPublicacao;
+    public Integer getEstoque() {
+        return estoque;
     }
 
-    public void setAnoPublicacao(Integer anoPublicacao) {
-        this.anoPublicacao = anoPublicacao;
+    public void setEstoque(Integer estoque) {
+        this.estoque = estoque;
     }
 }
